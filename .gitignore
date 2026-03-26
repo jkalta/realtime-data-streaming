@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Airflow
+airflow.db
+logs/
+*.pid
+
+# Docker
+*.tar
+docker-compose.override.yml
+
+# Spark
+metastore_db/
+spark-warehouse/
+
+# Hadoop / temp
+/tmp/
+*.crc
+
+# Cassandra
+*.db
+
+# Misc
+*.csv
+*.parquet
+*.json
